@@ -26,7 +26,7 @@ sealed partial class App : Application
     protected override void OnLaunched(LaunchActivatedEventArgs e)
     {
         var dispatcher = _dependencyContainer.Resolve<Dispatcher>();
-        foreach (var store in Resources.OfType<Store>())
+        foreach (var store in Resources.Values.OfType<Store>())
             dispatcher.Register(store);
 
         var rootFrame = Window.Current.Content as Frame;
@@ -75,7 +75,7 @@ We will be updating the configuration as we build the application, right now we 
 
 ```c#
 var dispatcher = _dependencyContainer.Resolve<Dispatcher>();
-foreach (var store in Resources.OfType<Store>())
+foreach (var store in Resources.Values.OfType<Store>())
     dispatcher.Register(store);
 ```
 
