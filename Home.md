@@ -4,6 +4,11 @@ FluxBase Namespace
 * __[Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)__ - Represents a dispatcher, responsible for publishing messages to subscribers (stores). Follows the publish-subscribe pattern.
 * __[Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)__ - Represents a store, responsible with managing application view state.
 
+Tutorials
+---------
+
+1. [Project Setup](https://github.com/Andrei15193/FluxBase/wiki/Project-Setup)
+
 Introduction
 ------------
 Flux Base is an implementation of Facebook's Flux architecture (see https://facebook.github.io/flux/docs/overview.html for more
