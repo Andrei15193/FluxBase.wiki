@@ -91,3 +91,5 @@ private void _OnNavigated(object sender, NavigationEventArgs e)
 Any navigation that occurs will ensure the target page has all of its dependencies injected, this may not be enough for more complex applications as there would be more UI components that call one or more different actions and they too will need to have their dependencies injected.
 
 That's all for the project setup, we have configured our main project and we are ready to implement the features.
+
+Next stop is [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View) where we will be defining our data models and main view.

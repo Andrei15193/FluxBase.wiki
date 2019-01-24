@@ -5,3 +5,4 @@ __FluxBase Namespace__\
 
 __Tutorials__\
 [Project Setup](https://github.com/Andrei15193/FluxBase/wiki/Project-Setup)
+[Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View)
