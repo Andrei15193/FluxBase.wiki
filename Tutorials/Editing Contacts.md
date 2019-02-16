@@ -165,3 +165,5 @@ else
 ```
 
 Now, when we edit contacts they will be updated upon save. The list of contacts will be updated accordingly and the edited contact selected, just like when we add one.
+
+In the next part we will cover [Deleting Contacts](https://github.com/Andrei15193/FluxBase/wiki/Deleting-Contacts) and introduce conditionals for more complex binding scenarios.
