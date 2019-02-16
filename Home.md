@@ -9,6 +9,7 @@ Tutorials
 
 1. [Project Setup](https://github.com/Andrei15193/FluxBase/wiki/Project-Setup)
 2. [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View)
+3. [Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts)
 
 Introduction
 ------------

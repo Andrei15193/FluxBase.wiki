@@ -108,15 +108,12 @@ Our main window will use a grid as a layout panel, two rows and two columns. The
                       Width="200"
                       Height="200" />
 
-        <!-- The TwoWay binding is only there as a workaround for a silly bug, it has no effect on the source.
-             Having the binding set to OneWay it will not update the list selection when the property is updated, it magically works using a TwoWay binding -->
         <ListView x:Name="ContactsListView"
                   Grid.Row="1"
                   Grid.Column="0"
                   SelectionMode="Single"
                   DataContext="{StaticResource ContactsStore}"
-                  ItemsSource="{Binding Contacts, Mode=OneWay}"
-                  SelectedItem="{Binding SelectedContact, Mode=TwoWay}">
+                  ItemsSource="{Binding Contacts, Mode=OneWay}">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <TextBlock>
@@ -226,3 +223,5 @@ public class BoolToVisibilityConverter : IValueConverter
 ```
 
 This is one of the benefits of Flux, with the unidirectional data flow we do not have to worry about converting the value back ever. It is safe to leave the `ConvertBack` as it is as we should never use two way bindings unless we really have to (see the mentioned _selected item bug_). Even in these cases the two way binding should not go all the way to the store. This can be handled using an intermediate object that accepts two way bindings but does not propagate all the way to the store, but it propagates changes from the store towards the view.
+
+Next part is [Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts) where we will be adding some functionality to our application and see how all the pieces fit together.

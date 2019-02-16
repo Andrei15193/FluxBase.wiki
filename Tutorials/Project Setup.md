@@ -92,4 +92,4 @@ Any navigation that occurs will ensure the target page has all of its dependenci
 
 That's all for the project setup, we have configured our main project and we are ready to implement the features.
 
-Next stop is [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View) where we will be defining our data models and main view.
+Next part is [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View) where we will be defining our data models and main view.
