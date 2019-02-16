@@ -209,3 +209,5 @@ private async void _DeleteContact(object sender, RoutedEventArgs e)
 ```
 
 We have covered all core features of any application, create, read, update and delete operations.
+
+In our final part of the tutorial we will be adding a final feature, [Filtering Contacts](https://github.com/Andrei15193/FluxBase/wiki/Filtering-Contacts).

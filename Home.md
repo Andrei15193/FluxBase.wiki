@@ -14,6 +14,7 @@ With this series of tutorials we will be covering a basic application that helps
 3. [Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts)
 4. [Editing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Editing-Contacts)
 5. [Deleting Contacts](https://github.com/Andrei15193/FluxBase/wiki/Deleting-Contacts)
+6. [Filtering Contacts](https://github.com/Andrei15193/FluxBase/wiki/Filtering-Contacts)
 
 Introduction
 ------------
