@@ -423,3 +423,5 @@ private void _Handle(ContactDetailsUpdatedActionData actionData)
 ```
 
 That's all we need for adding and viewing contacts in our application. We finally get to see the Flux architecture in action, we have actions that are called through user interaction that dispatch different messages, some messages are interpreted only by one store while in other cases we have the same message handled differently by different stores. All our flows are unidirectional, user triggres action which dispatches messages which update stores which update the view.
+
+In the next part we will be [Editing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Editing-Contacts).

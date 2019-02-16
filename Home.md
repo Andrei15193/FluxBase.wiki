@@ -7,9 +7,12 @@ FluxBase Namespace
 Tutorials
 ---------
 
+With this series of tutorials we will be covering a basic application that helps us manage a list of contacts. We will be viewing, adding, editing, deleting and filtering contacts to better illustrate how each component comes into play and how they all work together.
+
 1. [Project Setup](https://github.com/Andrei15193/FluxBase/wiki/Project-Setup)
 2. [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View)
 3. [Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts)
+4. [Editing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Editing-Contacts)
 
 Introduction
 ------------

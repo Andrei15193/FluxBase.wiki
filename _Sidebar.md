@@ -6,4 +6,5 @@
 __Tutorials__\
 [Project Setup](https://github.com/Andrei15193/FluxBase/wiki/Project-Setup)\
 [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View)\
-[Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts)
+[Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts)\
+[Editing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Editing-Contacts)
