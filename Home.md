@@ -159,9 +159,9 @@ case of synchronous operations, for asynchronous operations there should be two.
 initiated (e.g. "prepare to receive data") and another when the operation completes and the result is provided.
 
 The preparation dispatch can unload any unneeded data and set a loading state for the stores that are about to receive an
-update, in turn some views can display a progress bar or a progress ring indicating that the operation is underway and that
-it may take a bit time until the operation completes. Once the result dispatch is made the stores will load the information
-and update their loading state to done and in turn the views will no longer display the progress bar and display the
+update, in turn, some of the views can display a progress bar or a progress ring indicating that the operation is underway and that
+it may take a bit of time until it completes. Once the result dispatch is made the stores will load the information
+and update their loading state to done and the views will no longer show the progress bar and display the
 information.
 
 __Cancellation__ is an important part of asynchronous operations. This can be handled in multiple ways, either in the views
