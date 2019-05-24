@@ -18,5 +18,5 @@ A collection of ID objects previously returned from calling the [Register(Action
 The method only blocks for referred callbacks that are registered and have not yet been executed.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Dispatcher](Dispatcher-Class)

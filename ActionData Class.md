@@ -12,4 +12,4 @@ public class ActionData
 * __[ActionData()](ActionData-Constructor)__ - Initializes a new instance of the [ActionData](ActionData-Class) class.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)

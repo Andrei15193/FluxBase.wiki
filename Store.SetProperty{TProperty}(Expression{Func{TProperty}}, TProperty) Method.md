@@ -63,5 +63,5 @@ public class MyStore : Store
 There is no need to explicitly back properties with a field and manually raise the [PropertyChanged](Store.PropertyChanged-Event) event. This is all done by the `SetProperty` method.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Store](Store-Class)

@@ -17,5 +17,5 @@ Returns an object as an ID that can be used to unregister the provided _callback
 * __[ArgumentNullException](https://docs.microsoft.com/dotnet/api/system.argumentnullexception)__ - Thrown when _callback_ is `null`.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Dispatcher](Dispatcher-Class)

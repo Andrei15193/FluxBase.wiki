@@ -17,5 +17,5 @@ The ID object previously returned from calling the [Register(Action\<ActionData\
 The method only blocks if the referred callback is registered and has not yet been executed.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Dispatcher](Dispatcher-Class)

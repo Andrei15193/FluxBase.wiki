@@ -22,5 +22,5 @@ is called if one can be found.
 The search includes methods defined in base [Store](Store-Class)s even if they are private.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Store](Store-Class)

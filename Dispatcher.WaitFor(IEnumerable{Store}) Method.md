@@ -18,5 +18,5 @@ A collection of [Store](Store-Class)s previously subscribed using the [Register(
 The method only blocks for referred _stores_ that are registered and have not yet been executed.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Dispatcher](Dispatcher-Class)

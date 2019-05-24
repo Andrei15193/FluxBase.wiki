@@ -14,5 +14,5 @@ protected void NotifyPropertyChanged([CallerMemberName] string propertyName = nu
 The name of the property that was changed.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Store](Store-Class)

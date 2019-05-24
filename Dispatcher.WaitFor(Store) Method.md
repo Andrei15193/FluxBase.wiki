@@ -17,5 +17,5 @@ A [Store](Store-Class) previously subscribed using the [Register(Store)](Dispatc
 The method only blocks if the referred _store_ is registered and has not yet been executed.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)
 * [Dispatcher](Dispatcher-Class)

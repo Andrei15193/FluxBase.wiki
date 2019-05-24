@@ -28,4 +28,4 @@ public class Dispatcher
 * __[WaitFor(Store[])](Dispatcher.WaitFor(Store[])-Method)__ - Waits for the provided stores to complete.
 
 # See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)

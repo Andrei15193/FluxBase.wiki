@@ -22,4 +22,4 @@ public abstract class Store : INotifyPropertyChanged
 * __[SetProperty\<TProperty\>(Expression\<Func\<TProperty\>\>, TProperty)](Store.SetProperty{TProperty}(Expression{Func{TProperty}},-TProperty)-Method)__ - Dynamically updates a property and notifies observers about the change.
 
 ### See Also
-* [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
+* [FluxBase](Home)

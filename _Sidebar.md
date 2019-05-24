@@ -1,4 +1,4 @@
-[__FluxBase Namespace__](https://github.com/Andrei15193/FluxBase/wiki)\
+[__FluxBase Namespace__](Home)\
 [ActionData](ActionData-Class)\
 [Dispatcher](Dispatcher-Class)\
 [Store](Store-Class)
