@@ -1,4 +1,4 @@
-We have our view in place, our stores subscribed and our model ready. It's time to write our very first actions, one for loading contacts and one for adding them. We will start with the one that loads contacts so we know how to save them. For this we will declare two types subclassing [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class).
+We have our view in place, our stores subscribed and our model ready. It's time to write our very first actions, one for loading contacts and one for adding them. We will start with the one that loads contacts so we know how to save them. For this we will declare two types subclassing [ActionData](ActionData-Class).
 
 ```c#
 public class PrepareProcessContactsActionData : ActionData
@@ -82,7 +82,7 @@ public class ContactsActions
 }
 ```
 
-The only thing left is to handle the [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s that are dispatched in our store. We will be using the [SetProperty\<TProperty\>(Expression\<Func\<TProperty\>\>, TProperty)](https://github.com/Andrei15193/FluxBase/wiki/Store.SetProperty{TProperty}(Expression{Func{TProperty}},-TProperty)-Method) to notify observers about our changes and call the load action from our main view.
+The only thing left is to handle the [ActionData](ActionData-Class)s that are dispatched in our store. We will be using the [SetProperty\<TProperty\>(Expression\<Func\<TProperty\>\>, TProperty)](Store.SetProperty{TProperty}(Expression{Func{TProperty}},-TProperty)-Method) to notify observers about our changes and call the load action from our main view.
 
 When the `PrepareProcessContactsActionData` is dispatched we are setting the `IsLoading` property to `true`, property to which be bind to to display our process ring. Once the `ContactsLoadedActionData` is received we set the `IsLoading` property back to `false` and update the `Contacts` property so we can display something.
 
@@ -167,7 +167,7 @@ public class BoolConverter : IValueConverter
 }
 ```
 
-Same as before, we will define the [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s for this flow. One for reseting the form, one for hiding the form, one for signaling that the save operation has started and one that the save operation completed.
+Same as before, we will define the [ActionData](ActionData-Class)s for this flow. One for reseting the form, one for hiding the form, one for signaling that the save operation has started and one that the save operation completed.
 
 ```c#
 public class ResetContactDetailsActionData : ActionData
@@ -188,7 +188,7 @@ public class ContactDetailsUpdatedActionData : ActionData
 }
 ```
 
-First part is to get the form to show and hide as we toggle the add button. For this we will define two new methods on our actions class that will dispatch the corresponding [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class).
+First part is to get the form to show and hide as we toggle the add button. For this we will define two new methods on our actions class that will dispatch the corresponding [ActionData](ActionData-Class).
 
 ```c#
 public void Reset()
@@ -289,7 +289,7 @@ private async Task _WriteContactAsync(ContactDetails newContact, StorageFile con
 
 Same as before, we are using the ID of our contact as the file name and save the entire entity as [JSON](https://www.json.org/) in the file and the load method will pick them up.
 
-Next we will add an `AddAsync` action which will dispatch the related [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s and call the service.
+Next we will add an `AddAsync` action which will dispatch the related [ActionData](ActionData-Class)s and call the service.
 
 ```c#
 public async Task AddAsync(ContactDetails contact)
@@ -424,4 +424,4 @@ private void _Handle(ContactDetailsUpdatedActionData actionData)
 
 That's all we need for adding and viewing contacts in our application. We finally get to see the Flux architecture in action, we have actions that are called through user interaction that dispatch different messages, some messages are interpreted only by one store while in other cases we have the same message handled differently by different stores. All our flows are unidirectional, user triggres action which dispatches messages which update stores which update the view.
 
-In the next part we will be [Editing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Editing-Contacts).
+In the next part we will be [Editing Contacts](Editing-Contacts).

@@ -1,20 +1,20 @@
 FluxBase Namespace
 ------------------
 * __[ActionData](wiki/ActionData-Class)__ - Represents data that is dispatched from an action.
-* __[Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)__ - Represents a dispatcher, responsible for publishing messages to subscribers (stores). Follows the publish-subscribe pattern.
-* __[Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)__ - Represents a store, responsible with managing application view state.
+* __[Dispatcher](wiki/Dispatcher-Class)__ - Represents a dispatcher, responsible for publishing messages to subscribers (stores). Follows the publish-subscribe pattern.
+* __[Store](wiki/Store-Class)__ - Represents a store, responsible with managing application view state.
 
 Tutorials
 ---------
 
 With this series of tutorials we will be covering a basic application that helps us manage a list of contacts. We will be viewing, adding, editing, deleting and filtering contacts to better illustrate how each component comes into play and how they all work together.
 
-1. [Project Setup](https://github.com/Andrei15193/FluxBase/wiki/Project-Setup)
-2. [Data and Main View](https://github.com/Andrei15193/FluxBase/wiki/Data-and-Main-View)
-3. [Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts)
-4. [Editing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Editing-Contacts)
-5. [Deleting Contacts](https://github.com/Andrei15193/FluxBase/wiki/Deleting-Contacts)
-6. [Filtering Contacts](https://github.com/Andrei15193/FluxBase/wiki/Filtering-Contacts)
+1. [Project Setup](wiki/Project-Setup)
+2. [Data and Main View](wiki/Data-and-Main-View)
+3. [Adding and Viewing Contacts](wiki/Adding-and-Viewing-Contacts)
+4. [Editing Contacts](wiki/Editing-Contacts)
+5. [Deleting Contacts](wiki/Deleting-Contacts)
+6. [Filtering Contacts](wiki/Filtering-Contacts)
 
 Introduction
 ------------

@@ -30,9 +30,9 @@ public class ContactDetails
 }
 ```
 
-Once the window is loaded and ready for interaction we will call a load action so we get a list of all our contacts, while this happens a progress ring is displayed so the user knowns something is happening behind the scenes. Initially, our list will be empty, we haven't added any contacts yet since we can't really do that just yet. Our first feature will be adding contacts and seeing them in our list. In order to do this we need to define our [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)s to which our views bind to.
+Once the window is loaded and ready for interaction we will call a load action so we get a list of all our contacts, while this happens a progress ring is displayed so the user knowns something is happening behind the scenes. Initially, our list will be empty, we haven't added any contacts yet since we can't really do that just yet. Our first feature will be adding contacts and seeing them in our list. In order to do this we need to define our [Store](Store-Class)s to which our views bind to.
 
-One [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class) is the contacts store where we maintain our list of contacts and update a flag indicating whether the store is awaiting to receive information (i.e.: while contacts are beeing loaded). We will use the flag to determine whether a progress ring should be displayed or not.
+One [Store](Store-Class) is the contacts store where we maintain our list of contacts and update a flag indicating whether the store is awaiting to receive information (i.e.: while contacts are beeing loaded). We will use the flag to determine whether a progress ring should be displayed or not.
 
 ```c#
 public class ContactsStore : Store
@@ -43,7 +43,7 @@ public class ContactsStore : Store
 }
 ```
 
-Our second [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class) is the contact detials store where we are maintaining a `ContactDetails` instance and two flags. Same as before a flag indicating whether the [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class) is waiting on a message (i.e.: loading a contact from the file system) and a second flag that indicates if a `ContactDetails` instance is loaded. This flag will indicate whether we need to show the input fields for updating or adding a contact, this flag will be `true` when we are adding a new contact, in this case we haven't selected one from the list.
+Our second [Store](Store-Class) is the contact detials store where we are maintaining a `ContactDetails` instance and two flags. Same as before a flag indicating whether the [Store](Store-Class) is waiting on a message (i.e.: loading a contact from the file system) and a second flag that indicates if a `ContactDetails` instance is loaded. This flag will indicate whether we need to show the input fields for updating or adding a contact, this flag will be `true` when we are adding a new contact, in this case we haven't selected one from the list.
 
 ```c#
 public class ContactDetailsStore : Store
@@ -56,9 +56,9 @@ public class ContactDetailsStore : Store
 }
 ```
 
-We will be updating each store as we move along, mostly with handle methods for interpreting different messages coming from the [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class). All our [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class) will be defined in a separate namespace, same as we did with the models.
+We will be updating each store as we move along, mostly with handle methods for interpreting different messages coming from the [Dispatcher](Dispatcher-Class). All our [Store](Store-Class) will be defined in a separate namespace, same as we did with the models.
 
-Now, to define our UI. First we need to update `App.xaml` so we can reference our newly defined [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)s.
+Now, to define our UI. First we need to update `App.xaml` so we can reference our newly defined [Store](Store-Class)s.
 
 ```xml
 <Application x:Class="MyContacts.App"
@@ -224,4 +224,4 @@ public class BoolToVisibilityConverter : IValueConverter
 
 This is one of the benefits of Flux, with the unidirectional data flow we do not have to worry about converting the value back ever. It is safe to leave the `ConvertBack` as it is as we should never use two way bindings unless we really have to (see the mentioned _selected item bug_). Even in these cases the two way binding should not go all the way to the store. This can be handled using an intermediate object that accepts two way bindings but does not propagate all the way to the store, but it propagates changes from the store towards the view.
 
-Next part is [Adding and Viewing Contacts](https://github.com/Andrei15193/FluxBase/wiki/Adding-and-Viewing-Contacts) where we will be adding some functionality to our application and see how all the pieces fit together.
+Next part is [Adding and Viewing Contacts](Adding-and-Viewing-Contacts) where we will be adding some functionality to our application and see how all the pieces fit together.

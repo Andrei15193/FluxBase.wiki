@@ -7,8 +7,8 @@ public void WaitFor(Store store)
 ```
 
 ### Parameters
-* __store__ [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)\
-A [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class) previously subscribed using the [Register(Store)](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher.Register(Store)-Method) method.
+* __store__ [Store](Store-Class)\
+A [Store](Store-Class) previously subscribed using the [Register(Store)](Dispatcher.Register(Store)-Method) method.
 
 ### Exceptions
 * __[ArgumentNullException](https://docs.microsoft.com/dotnet/api/system.argumentnullexception)__ - Thrown when _store_ is `null`.
@@ -18,4 +18,4 @@ The method only blocks if the referred _store_ is registered and has not yet bee
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)

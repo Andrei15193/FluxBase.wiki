@@ -9,7 +9,7 @@ public class ActionData
 ```
 
 ### Constructors
-* __[ActionData()](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Constructor)__ - Initializes a new instance of the [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class) class.
+* __[ActionData()](ActionData-Constructor)__ - Initializes a new instance of the [ActionData](ActionData-Class) class.
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)

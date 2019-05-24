@@ -8,7 +8,7 @@ public bool Unregister(object id)
 
 ### Parameters
 * __id__ [object](https://docs.microsoft.com/dotnet/api/system.object)
-The ID object previously returned from calling the [Register(Action\<ActionData\>)](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher.Register(Action{ActionData})-Method) method.
+The ID object previously returned from calling the [Register(Action\<ActionData\>)](Dispatcher.Register(Action{ActionData})-Method) method.
 
 ### Returns [bool](https://docs.microsoft.com/dotnet/api/system.boolean)
 Returns `true` if the handler was unregistered; otherwise `false`.
@@ -18,4 +18,4 @@ Returns `true` if the handler was unregistered; otherwise `false`.
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)

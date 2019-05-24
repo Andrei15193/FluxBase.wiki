@@ -1,4 +1,4 @@
-With all our testing from our prevrious parts we probably ended up with a bunch of contacts that don't really mean much, let's delete them. For this we will add one more [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class) that will represent the completion of our delete operation, when we intiate it we will be using `PrepareProcessContactDetailsActionData`. The very same one when we add and update a contact, I think we are starting to see a pattern here.
+With all our testing from our prevrious parts we probably ended up with a bunch of contacts that don't really mean much, let's delete them. For this we will add one more [ActionData](ActionData-Class) that will represent the completion of our delete operation, when we intiate it we will be using `PrepareProcessContactDetailsActionData`. The very same one when we add and update a contact, I think we are starting to see a pattern here.
 
 ```c#
 public class ContactDeletedActionData : ActionData
@@ -210,4 +210,4 @@ private async void _DeleteContact(object sender, RoutedEventArgs e)
 
 We have covered all core features of any application, create, read, update and delete operations.
 
-In our final part of the tutorial we will be adding a final feature, [Filtering Contacts](https://github.com/Andrei15193/FluxBase/wiki/Filtering-Contacts).
+In our final part of the tutorial we will be adding a final feature, [Filtering Contacts](Filtering-Contacts).

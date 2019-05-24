@@ -7,8 +7,8 @@ public void WaitFor(IEnumerable<Store> stores)
 ```
 
 ### Parameters
-* __store__ [IEnumerable](https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1)\<[Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)\>\
-A collection of [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)s previously subscribed using the [Register(Store)](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher.Register(Store)-Method) method.
+* __store__ [IEnumerable](https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1)\<[Store](Store-Class)\>\
+A collection of [Store](Store-Class)s previously subscribed using the [Register(Store)](Dispatcher.Register(Store)-Method) method.
 
 ### Exceptions
 * __[ArgumentNullException](https://docs.microsoft.com/dotnet/api/system.argumentnullexception)__ - Thrown when _stores_ is `null`.
@@ -19,4 +19,4 @@ The method only blocks for referred _stores_ that are registered and have not ye
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)

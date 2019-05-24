@@ -15,4 +15,4 @@ The name of the property that was changed.
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)
+* [Store](Store-Class)

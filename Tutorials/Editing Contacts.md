@@ -15,7 +15,7 @@ To select an item we will listen to the [ItemClick](https://docs.microsoft.com/u
           ItemClick="_SelectContact">
 ```
 
-We will use two [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s, one for signaling that the load operation started and one when it completes. We already have `PrepareProcessContactDetailsActionData` which signals the beginning of a contact operation so we will reuse that, we only need to define an [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class) for when the contact was loaded.
+We will use two [ActionData](ActionData-Class)s, one for signaling that the load operation started and one when it completes. We already have `PrepareProcessContactDetailsActionData` which signals the beginning of a contact operation so we will reuse that, we only need to define an [ActionData](ActionData-Class) for when the contact was loaded.
 
 ```c#
 public class ContactDetailsLoadedActionData : ActionData
@@ -24,7 +24,7 @@ public class ContactDetailsLoadedActionData : ActionData
 }
 ```
 
-Some of these [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s have no distinction between what data, if any, they provide. [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s are not all about what they contain, but about their type as well. We can distinguish between what each [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class) represents from the concrete type, an alternative to this is to provide the _action type_ as a property and filter out what we want to do in each handler, in case we handle that type of notification. It boils down to personal preferrence on how developers want to write their code, there are pros and cons for all approaches. Pick one that you think is best for your application and stick with it. If you later on find out that it doesn't work as good, you can always refactor.
+Some of these [ActionData](ActionData-Class)s have no distinction between what data, if any, they provide. [ActionData](ActionData-Class)s are not all about what they contain, but about their type as well. We can distinguish between what each [ActionData](ActionData-Class) represents from the concrete type, an alternative to this is to provide the _action type_ as a property and filter out what we want to do in each handler, in case we handle that type of notification. It boils down to personal preferrence on how developers want to write their code, there are pros and cons for all approaches. Pick one that you think is best for your application and stick with it. If you later on find out that it doesn't work as good, you can always refactor.
 
 Next we will extend our service to allow us to load the details of a contact.
 
@@ -141,7 +141,7 @@ public async Task UpdateAsync(ContactDetails contact)
 }
 ```
 
-We already handle the [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s and there's nothing new to interpret about them, there are no changes in our stores. We only need to update the event handler for saving contacts, if it is a new one then we call `AddAsync` otherwise it is an existing one and we call `UpdateAsync`.
+We already handle the [ActionData](ActionData-Class)s and there's nothing new to interpret about them, there are no changes in our stores. We only need to update the event handler for saving contacts, if it is a new one then we call `AddAsync` otherwise it is an existing one and we call `UpdateAsync`.
 
 ```c#
 var contact = new ContactDetails
@@ -166,4 +166,4 @@ else
 
 Now, when we edit contacts they will be updated upon save. The list of contacts will be updated accordingly and the edited contact selected, just like when we add one.
 
-In the next part we will cover [Deleting Contacts](https://github.com/Andrei15193/FluxBase/wiki/Deleting-Contacts) and introduce conditionals for more complex binding scenarios.
+In the next part we will cover [Deleting Contacts](Deleting-Contacts) and introduce conditionals for more complex binding scenarios.

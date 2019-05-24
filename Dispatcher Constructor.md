@@ -1,4 +1,4 @@
-Initializes a new instance of the [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class) class.
+Initializes a new instance of the [Dispatcher](Dispatcher-Class) class.
 
 This is a [public](https://docs.microsoft.com/dotnet/csharp/language-reference/keywords/public) constructor.
 
@@ -8,4 +8,4 @@ public Dispatcher()
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)

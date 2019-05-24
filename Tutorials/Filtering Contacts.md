@@ -47,7 +47,7 @@ Now we can update our list binding and define our filter text box.
 </Grid>
 ```
 
-No new [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)s needed, we will use the existing ones. We only need one more handler in our `ContactsStore` for when we unload the contact details. Up until now it was not possible to deselect a contact.
+No new [ActionData](ActionData-Class)s needed, we will use the existing ones. We only need one more handler in our `ContactsStore` for when we unload the contact details. Up until now it was not possible to deselect a contact.
 
 ```c#
 private void _Handle(UnloadContactDetailsActionData actionData)

@@ -7,7 +7,7 @@ public void Dispatch(ActionData actionData)
 ```
 
 ### Parameters
-* __actionData__ [ActionData](https://github.com/Andrei15193/FluxBase/wiki/ActionData-Class)\
+* __actionData__ [ActionData](ActionData-Class)\
 The message to dispatch.
 
 ### Exceptions
@@ -15,4 +15,4 @@ The message to dispatch.
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)

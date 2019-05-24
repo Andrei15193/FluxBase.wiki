@@ -7,8 +7,8 @@ public bool Unregister(Store store)
 ```
 
 ### Parameters
-* __store__ [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)\
-The previously subscribed to messages using the [Register(Store)](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher.Register(Store)-Method) method.
+* __store__ [Store](Store-Class)\
+The previously subscribed to messages using the [Register(Store)](Dispatcher.Register(Store)-Method) method.
 
 ### Returns [bool](https://docs.microsoft.com/dotnet/api/system.boolean)
 Returns `true` if the _store_ was unregistered; otherwise `false`.
@@ -18,4 +18,4 @@ Returns `true` if the _store_ was unregistered; otherwise `false`.
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)

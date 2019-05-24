@@ -1,4 +1,4 @@
-Initializes a new instance of the [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class) class.
+Initializes a new instance of the [Store](Store-Class) class.
 
 This is a [protected](https://docs.microsoft.com/dotnet/csharp/language-reference/keywords/protected) constructor.
 
@@ -8,4 +8,4 @@ protected Store()
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)
+* [Store](Store-Class)

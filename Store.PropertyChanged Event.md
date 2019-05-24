@@ -8,4 +8,4 @@ public event PropertyChangedEventHandler PropertyChanged;
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Store](https://github.com/Andrei15193/FluxBase/wiki/Store-Class)
+* [Store](Store-Class)

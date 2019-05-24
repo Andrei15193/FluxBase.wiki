@@ -8,7 +8,7 @@ public void WaitFor(IEnumerable<object> ids)
 
 ### Parameters
 * __ids__ [IEnumerable](https://docs.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1)\<[object](https://docs.microsoft.com/dotnet/api/system.object)\>\
-A collection of ID objects previously returned from calling the [Register(Action\<ActionData\>)](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher.Register(Action{ActionData})-Method) method.
+A collection of ID objects previously returned from calling the [Register(Action\<ActionData\>)](Dispatcher.Register(Action{ActionData})-Method) method.
 
 ### Exceptions
 * __[ArgumentNullException](https://docs.microsoft.com/dotnet/api/system.argumentnullexception)__ - Thrown when _id_ is `null`.
@@ -19,4 +19,4 @@ The method only blocks for referred callbacks that are registered and have not y
 
 ### See Also
 * [FluxBase](https://github.com/Andrei15193/FluxBase/wiki)
-* [Dispatcher](https://github.com/Andrei15193/FluxBase/wiki/Dispatcher-Class)
+* [Dispatcher](Dispatcher-Class)
